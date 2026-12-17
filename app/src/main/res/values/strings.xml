@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Ledgerly</string>
+
+    <!-- Navigation -->
+    <string name="nav_daily">Daily</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_budgets">Budgets</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_search">Search expenses</string>
+    <string name="action_close_search">Close search</string>
+    <string name="action_prev_month">Previous month</string>
+    <string name="action_next_month">Next month</string>
+    <string name="action_prev_day">Previous day</string>
+    <string name="action_next_day">Next day</string>
+
+    <!-- Daily Screen -->
+    <string name="daily_header_subtitle">Daily Expense Ledger</string>
+    <string name="daily_today_spent">Spent Today</string>
+    <string name="daily_month_spent">Month Total</string>
+    <string name="daily_allowance_label">Daily Pace</string>
+    <string name="daily_remaining_month">Remaining</string>
+    <string name="daily_over_month">Over Budget</string>
+    <string name="daily_filter_all_month">All Month</string>
+    <string name="daily_filter_selected_day">Selected Day</string>
+    <string name="daily_search_hint">Search merchant, note, or category</string>
+    <string name="daily_empty_title">No expenses logged yet</string>
+    <string name="daily_empty_body">Tap Add Expense to record coffee, groceries, bills, or anything you spend today. Your visual reports update automatically.</string>
+    <string name="daily_empty_day_title">Nothing spent on this day</string>
+    <string name="daily_empty_day_body">Switch to All Month or tap Add Expense to log a purchase for this date.</string>
+    <string name="daily_local_notice">Stored locally on your device</string>
+    <string name="expense_deleted_msg">Expense removed</string>
+    <string name="tx_count_format">%d entries</string>
+    <string name="tx_count_single">1 entry</string>
+
+    <!-- Add / Edit Expense Sheet -->
+    <string name="sheet_new_expense">Log Expense</string>
+    <string name="sheet_edit_expense">Edit Expense</string>
+    <string name="field_amount">Amount</string>
+    <string name="field_title">Merchant or Description</string>
+    <string name="field_title_placeholder">e.g. Trader Joe\'s, Metro Pass</string>
+    <string name="field_category">Category</string>
+    <string name="field_date">Date</string>
+    <string name="field_payment">Payment Method</string>
+    <string name="field_note">Note (optional)</string>
+    <string name="field_note_placeholder">Add details or receipt memo</string>
+    <string name="error_invalid_amount">Enter an amount greater than $0.00</string>
+    <string name="error_empty_title">Enter a short merchant or description</string>
+
+    <!-- Reports Screen -->
+    <string name="reports_title">Visual Reports</string>
+    <string name="reports_subtitle">Spending trends &amp; budget variance</string>
+    <string name="period_week">7 Days</string>
+    <string name="period_month">Month</string>
+    <string name="period_30_days">30 Days</string>
+    <string name="chart_daily_trend_title">Daily Spending Trend</string>
+    <string name="chart_daily_target_legend">Daily Target</string>
+    <string name="chart_within_target">Within Pace</string>
+    <string name="chart_over_target">Over Pace</string>
+    <string name="chart_tap_bar_hint">Tap any bar to inspect daily total</string>
+    <string name="chart_category_mix_title">Category Breakdown</string>
+    <string name="chart_category_tap_hint">Tap a slice or row to highlight</string>
+    <string name="chart_budget_vs_actual_title">Budget vs. Actual</string>
+    <string name="insight_avg_daily">Daily Avg</string>
+    <string name="insight_peak_day">Peak Day</string>
+    <string name="insight_top_category">Top Category</string>
+    <string name="insight_runway">Safe / Day</string>
+    <string name="reports_empty_title">Your visual reports await</string>
+    <string name="reports_empty_body">Log a few daily expenses to unlock daily trend bars, category donut charts, and budget variance meters.</string>
+
+    <!-- Budgets Screen -->
+    <string name="budgets_title">Budget Planner</string>
+    <string name="budgets_subtitle">Monthly spending cap &amp; category limits</string>
+    <string name="budget_monthly_cap">Monthly Overall Budget</string>
+    <string name="budget_edit_cap">Edit Cap</string>
+    <string name="budget_allocated_summary">Category limits sum: %1$s of %2$s</string>
+    <string name="budget_category_limits_title">Category Limits</string>
+    <string name="budget_no_limit">No limit set</string>
+    <string name="budget_set_limit_title">Set %s Budget</string>
+    <string name="budget_monthly_dialog_title">Monthly Spending Cap</string>
+    <string name="budget_amount_label">Monthly limit ($)</string>
+    <string name="budget_remove_limit">Remove Limit</string>
+    <string name="budget_left_label">%s left</string>
+    <string name="budget_over_label">%s over</string>
+</resources>

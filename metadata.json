@@ -1,0 +1,6 @@
+{
+  "name": "Ledgerly",
+  "description": "Track daily expenses, manage category budgets, and view visual spending reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
